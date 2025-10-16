@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Mahasiswa</title>
+</head>
+<body>
+    <h2><b>Form Mahasiswa</b></h2>
+
+    <form>
+            <legend><b>Data Mahasiswa</b></legend>
+            <table>
+                <tr>
+                    <td>Nama</td>
+                    <td>:</td>
+                    <td><input type="text" name="nama"></td>
+                </tr>
+                <tr>
+                    <td>NPM</td>
+                    <td>:</td>
+                    <td><input type="text" name="npm"></td>
+                </tr>
+                <tr>
+                    <td>Kelas</td>
+                    <td>:</td>
+                    <td>
+                        <select name="kelas">
+                            <option value="">-- Pilih Kelas --</option>
+                            <option value="TI-1A">TI-1A</option>
+                            <option value="TI-1B">TI-1B</option>
+                            <option value="TI-1C">TI-1C</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>:</td>
+                    <td>
+                        <input type="radio" name="jk" value="Pria"> Pria
+                        <input type="radio" name="jk" value="Wanita"> Wanita
+                    </td>
+                </tr>
+            </table>
+
+        <br>
+
+            <legend><b>Tempat Tinggal Mahasiswa</b></legend>
+            <table>
+                <tr>
+                    <td>Alamat</td>
+                    <td>:</td>
+                    <td><textarea name="alamat" rows="3" cols="30"></textarea></td>
+                </tr>
+                <tr>
+                    <td>Kecamatan</td>
+                    <td>:</td>
+                    <td><input type="text" name="kecamatan"></td>
+                </tr>
+                <tr>
+                    <td>Kabupaten/Kota</td>
+                    <td>:</td>
+                    <td><input type="text" name="kabupaten"></td>
+                </tr>
+                <tr>
+                    <td>Provinsi</td>
+                    <td>:</td>
+                    <td><input type="text" name="provinsi"></td>
+                </tr>
+                <tr>
+                    <td>Kode Pos</td>
+                    <td>:</td>
+                    <td><input type="text" name="kodepos"></td>
+                </tr>
+            </table>
+
+        <br>
+
+            <legend><b>Lain-lainnya</b></legend>
+            <table>
+                <tr>
+                    <td>Bahasa Pemrograman</td>
+                    <td>:</td>
+                    <td>
+                        <input type="checkbox" name="bahasa" value="C/C++"> C / C++
+                        <input type="checkbox" name="bahasa" value="GoLang"> Go Lang
+                        <input type="checkbox" name="bahasa" value="Python"> Python
+                        <input type="checkbox" name="bahasa" value="PHP"> PHP
+                        <input type="checkbox" name="bahasa" value="Javascript"> Javascript
+                        <input type="checkbox" name="bahasa" value="Ruby"> Ruby
+                        <input type="checkbox" name="bahasa" value="Lainnya"> Lainnya
+                    </td>
+                </tr>
+                <tr>
+                    <td>Kegiatan</td>
+                    <td>:</td>
+                    <td>
+                        <input type="checkbox" name="kegiatan" value="Organisasi Kemahasiswaan"> Organisasi Kemahasiswaan<br>
+                        <input type="checkbox" name="kegiatan" value="Organisasi Luar Kampus"> Organisasi di Luar Kampus<br>
+                        <input type="checkbox" name="kegiatan" value="Bidang Olahraga"> Bidang Olahraga<br>
+                        <input type="checkbox" name="kegiatan" value="Bidang Seni"> Bidang Seni<br>
+                        <input type="checkbox" name="kegiatan" value="Lainnya"> Lainnya
+                    </td>
+                </tr>
+            </table>
+
+        <br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
